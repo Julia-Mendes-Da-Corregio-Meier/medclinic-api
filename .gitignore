@@ -1,0 +1,22 @@
+
+# Dependências
+node_modules/
+
+# Arquivos compilados
+dist/
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Permitir o modelo de configuração
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Arquivos do sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
